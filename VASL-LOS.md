@@ -72,3 +72,6 @@ The LOS engine does not enforce the requirement that terrain be visible on both 
 SSR transformations are "sticky." If you convert grain to open ground you can't go back into the board picker and change grain to brush. The work-around is to pick the boards again and apply the desired transformation.
 
 Hindrances along continuous slope are not detected.
+
+Board configurations where two half-hexes containing unlike terrain types are ajoined will give unexpected results in those hexes. For example board 08 contains orchards half hexes that might be butted up again open ground. 
+
