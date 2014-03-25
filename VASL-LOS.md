@@ -73,5 +73,5 @@ SSR transformations are "sticky." If you convert grain to open ground you can't 
 
 Hindrances along continuous slope are not detected.
 
-Board configurations where two half-hexes containing unlike terrain types are ajoined will give unexpected results in those hexes. For example board 08 contains orchards half hexes that might be butted up again open ground. 
+Board configurations where two half-hexes containing unlike terrain types are ajoined will give unexpected results in those hexes. For example board 08 contains orchards half hexes that might be butted up against open ground. 
 
