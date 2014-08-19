@@ -29,7 +29,7 @@ Notice that in Help -> Error Log, you can get some information about your instal
 Most boards and extensions are not included in the VASL release. They're frequently updated, more frequently than VASL. The map creators are a different bunch from the VASL or VASSAL developers. So we don't share source, yet. Thus you need to download the maps from a different place. For this you have three choices: 
 
 1. You either synchronize with a Git repository, but for this you will need to install a local Git client and do some minor technical steps. There is a guide for it.
-1. Or you download the entire package once and then do manual upgrades every now and then, which takes a lot longer. So if you want to do this, you need to donwload the entire extensions and mapboards collection from GitHub. The bundle is large, so it will take a while to download. Unzip it to a safe place and remember the path. 
+1. Or you [download the entire package](http://vasl-developers.github.io/vasl-boards-extensions/) once and then do manual upgrades every now and then, which takes a lot longer. So if you want to do this, you need to donwload the entire extensions and mapboards collection from GitHub. The bundle is large, so it will take a while to download. Unzip it to a safe place and remember the path. 
 1. Grab the maps and overlays from [vasl.info](http://vasl.info/boards.htm). This requires a manual download and unpacking process. Not difficult, to be sure.
 
 Later, in VASL, you can configure directories for mapboards, overlays and extensions.
