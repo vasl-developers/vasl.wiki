@@ -6,8 +6,9 @@ Install Maven 3.1.0 from  http://maven.apache.org/. Add the path to the mvn comm
 
 # Configuring Maven
 
-You need a special settings.xml in order to be able to build VASL. This file goes into your home directory in the .m2 subdirectory. Use These contents but do replace the path to your JDK (if you have a path with spaces, you need to quote it):
+You need a special settings.xml in order to be able to build VASL. This file goes into your home directory in the .m2 subdirectory (the ~/.m2 folder). Use These contents but do replace the path to your JDK (if you have a path with spaces, you DON'T need to quote it):
 
+````
 	<settings>
 		<profiles>
 			<profile>
@@ -39,6 +40,12 @@ You need a special settings.xml in order to be able to build VASL. This file goe
 			</profile>
 		</profiles>
 	</settings>
+````
+
+For an x64 program files location of the jdk, this worked:
+````
+<jdk>C:\Program Files\Java\jdk1.7.0_67</jdk>
+````
 
 # Building VASL
 
