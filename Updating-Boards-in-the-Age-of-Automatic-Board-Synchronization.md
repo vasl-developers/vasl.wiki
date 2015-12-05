@@ -12,6 +12,6 @@ To update a board the board author needs to:
  
  5. Check the updated board into the VASL board repository. 
  
- 6. Check the updated board file, including the update board version document, into the VASL code repository. 
+ 6. Check the updated board files, including the update board version document, into the VASL code repository. 
 
-Steps 5 must be completed before step 6 and should be done at the same time. 
+Steps 5 must be completed before step 6 and should be done in close succession. 
