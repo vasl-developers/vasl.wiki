@@ -1,12 +1,15 @@
 INTRO
+
 This page describes the process for adding newly created (or updated) VASL boards to the VASL system, including the addition of LOSData to enable LOS checking. It includes all of the steps required to ensure that new boards can be accessed by the automatic board synchronization feature contained in VASL 6.3.x and higher. In addition, it describes the process for manually adding/updating boards on http://vasl.info/.
  
 This page does not describe the process for creating new VASL maps using graphical tools. Instructions for doing so are found elsewhere.
  
 AUTOMATIC BOARD SYNCING
+
 The automatic board synchronization feature in VASL, introduced in version 6.3 uses the [GitHub VASL board repository](https://github.com/vasl-developers/vasl-boards-extensions/tree/master/boards) as the "source of truth" for the current version of the boards along with the [board version document](https://github.com/vasl-developers/vasl/blob/develop/boards/v5boardVersions.txt), located in the VASL code base, which maintains the active version of each board. These two vehicles need to be kept in synch when a board is created or updated. 
 
 VASL BOARDS
+
 VASL board files (or boardarchive files as they are often called) are .zip files with the extension .zip removed from the file name. (for example, bd20 is bd20.zip without the .zip extension). As such, a VASL board file is a collection of other files, including the map graphic, all of which are required for the board to function properly in VASL.
 
 A VASL board must contain the following files:
@@ -26,6 +29,7 @@ In addition, a VASL board may contain the following files:
 6.	A file named LOSData, which contains the LOS data used by VASL when performing LOS checks on the board. This file is created from an initial version of the VASL board file as described below. 
 
 CREATING OR UPDATING VASL BOARDS
+
 Map elves create a VASL board file as the output of the map-making process. Having first created all of the mandatory and optional files required (with the exception of the LOSData file which is not created at this stage), a number of steps are necessary to create the board file and add it to the VASL system:
 
 1.	Add all of the required files to a .zip file in the VASL code repository in the at github.com/vasl-developers/vasl/develop/boards/src.  
