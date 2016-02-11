@@ -1,0 +1,58 @@
+INTRO
+This page describes the process for adding newly created (or updated) VASL boards to the VASL system, including the addition of LOSData to enable LOS checking. It includes all of the steps required to ensure that new boards can be accessed by the automatic board synchronization feature contained in VASL 6.3.x and higher. In addition, it describes the process for manually adding/updating boards on http://vasl.info/.
+ 
+This page does not describe the process for creating new VASL maps using graphical tools. Instructions for doing so are found elsewhere.
+ 
+AUTOMATIC BOARD SYNCING
+The automatic board synchronization feature in VASL, introduced in version 6.3 uses the [GitHub VASL board repository](https://github.com/vasl-developers/vasl-boards-extensions/tree/master/boards) as the "source of truth" for the current version of the boards along with the [board version document](https://github.com/vasl-developers/vasl/blob/develop/boards/v5boardVersions.txt), located in the VASL code base, which maintains the active version of each board. These two vehicles need to be kept in synch when a board is created or updated. 
+
+VASL BOARDS
+VASL board files (or boardarchive files as they are often called) are .zip files with the extension .zip removed from the file name. (for example, bd20 is bd20.zip without the .zip extension). As such, a VASL board file is a collection of other files, including the map graphic, all of which are required for the board to function properly in VASL.
+
+A VASL board must contain the following files:
+
+1.	A .gif file which is the actual graphical image of the map (for example, bd20.gif). The name of the .gif file should follow the pattern “bd” & yourboardname & “.gif”.
+2.	A file named boardmetadata.xml, which is an .xml file following a prescribed structure. See example for details.
+3.	A file named data which is a .txt file with the .txt extension removed from the name. It follows a prescribed structure:
+
+        Version x.x
+        Comments, such as who created the board graphic or updated it can be added on a separate line and should be      proceed by “//”.
+
+4.	Four additional txt files, all without the .txt extension in their name, named “colors”, “colorSSR”, “overlaySSR”, and “SSRControls”. These files are used to govern terrain transformations on the map when being used in VASL. They are all created during the map-making process, following the requirements set out for them. 
+
+In addition, a VASL board may contain the following files:
+
+5.	A number of additional .gif files representing overlay files specific to the board. The map-making process includes directions on creating and naming these files. 
+6.	A file named LOSData, which contains the LOS data used by VASL when performing LOS checks on the board. This file is created from an initial version of the VASL board file as described below. 
+
+CREATING OR UPDATING VASL BOARDS
+Map elves create a VASL board file as the output of the map-making process. Having first created all of the mandatory and optional files required (with the exception of the LOSData file which is not created at this stage), a number of steps are necessary to create the board file and add it to the VASL system:
+
+1.	Add all of the required files to a .zip file in the VASL code repository in the at github.com/vasl-developers/vasl/develop/boards/src.  
+2.	Compile/build (the terms are interchangeable), the board file manually or by using BoardBuilder. See separate instructions on the Wiki for using Boardbuilder. 
+3.	Place a copy of the VASL board file into the VASL board repository at  github.com/vasl-developers/vasl-boards-extensions/boards.
+4.	Update the board version document named “v5boardVersions.txt” file in the VASL code repository /boards directory.
+5.	Step 3 must be completed before step 4 and the two should be done in close succession.
+
+In addition, map elves are asked to place the layered file (PSD/XCF) used in the map-making process into the VASL code repository /src directory along with the other files as per step 1 above. This would include the matching layered file for each of the .gif files in the board. These layered files should not be included in the VASL board file produced in step 2 above. 
+
+Updating an existing board involves the same steps, but first, map elves should clone a copy of the VASL code repository and the vasl board repository. They will use the code repository to obtain the necessary files from the /src directory.  
+Using those files, map elves can make changes to the board. They should then use steps 1 to 4 above to update the board files in the VASL code repository and VASL board repository as appropriate. 
+
+ADDING LOSDATA TO A BOARD 
+
+Adding LOSData to a board begins with an already existing board file and involves the following steps, which are very similar to those in the proceeding section with one major addition covered by steps 2-4.
+ 
+1.	Obtain a VASL board file from the VASL board repository at github.com/vasl-developers/vasl-boards-extensions/boards. 
+2.	Open the VASL board file using the LOS-GUI program that is part of the VASL code repository. 
+3.	The LOS-GUI program uses the boardmetadata.xml file and the map .gif file contained in the VASL board file to automatically generate most of the LOS data required.  Add any missing data or correct errors by using the LOS-GUI functionality. 
+4.	Save the board file from with the LOS-GUI program. At this step a LOSData file is created and automatically added to the VASL board file. 
+5.	Add the LOSData file  to the board .zip file in the VASL code repository in the at github.com/vasl-developers/vasl/develop/boards/src.  
+6.	Compile/build the board file by using BoardBuilder. See separate instructions on the Wiki for using Boardbuilder. 
+7.	Place a copy of the updated VASL board file into the VASL board repository at  github.com/vasl-developers/vasl-boards-extensions/boards.
+8.	Update the board version document named “v5boardVersions.txt” file in the VASL code repository /boards directory.
+9.	Step 7 must be completed before step 8 and the two should be done in close succession.
+
+At this stage the process is complete. All of the source files are stored in the VASL code repository boards/src directory. The compiled VASL board file is in the VASL board repository /boards directory. VASL 6.3 and higher will use this repository to automatically check for updates of the board and download them when VASL users select the board for use in a scenario. 
+
+For gamers not using VASL 6.3 and higher, updating to the latest version of the boards is a manual process that starts by downloading the boards from http://vasl.info.  So, the final version of the board file in the VASL board repository must be transferred to vasl.info and enclosed in a zip file for downloading. This is a separate and distinct process.  
