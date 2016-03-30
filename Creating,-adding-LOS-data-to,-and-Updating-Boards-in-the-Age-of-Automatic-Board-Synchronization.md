@@ -53,7 +53,9 @@ After placing the VASL Board file in the VASL board repository, update the board
 **# 4. Add/Update the VASL Board file on the Vasl.info website**
 Wrap the VASL Board file created in step 2 in a .zip file with the same name. Note, this is not the same as adding a .zip suffix to the VASL Board file name. You need to zip the VASL Board file into a .zip file. 
 
-Place the .zip file into the vasl-website repository. This should be able to be done using the same process as outlined in step 4, using the vasl-website master as the starting point. There may be other ways to do this manually. 
+Place the .zip file into the vasl-website repository. This should be able to be done using the same process as outlined in step 4, using the vasl-website master as the starting point. There may be other ways to do this manually.
+
+Update the vasl-website/boards/versions.json document to include the new board version. 
 
 All 4 steps above need to be completed in order for the new/updating board to available on the website and via automatic board synchronization. 
 
