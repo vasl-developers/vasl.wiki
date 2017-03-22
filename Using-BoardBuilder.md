@@ -4,7 +4,7 @@ The build/compile (the terms have the same meaning in this context) action is on
 
 Boardbuilder is included in the VASL code repository. To use it, it is necessary to clone a copy of the VASL code repository. Instructions for doing so are included in the [GettingStartedWithVASLDevelopment.docx](https://github.com/vasl-developers/vasl/blob/develop/dev%20documentation/GettingStartedWithVASLDevelopment.docx) found in the /dev documentation directory of github.com/vasl-developers/vasl. 
 
-Once the VASL code repository is installed on a local machine, it is necessary to configure BoardBuilder to run. Procedures for doing so will differ depending on the IDE being used. The following instructions are based on the IntelliJ IDE from JetBrains and mirror Section 4.1.3.2 of the GettingStartedwithVASLDevelopment.docx.
+Once the VASL code repository is installed on a local machine, it is necessary to configure BoardBuilder to run. Procedures for doing so will differ depending on the IDE being used. The following instructions are based on the IntelliJ IDE from JetBrains and mirror Section 4.1.3.2 of [GettingStartedWithVASLDevelopment.docx](https://github.com/vasl-developers/vasl/blob/develop/dev%20documentation/GettingStartedWithVASLDevelopment.docx).
 
 1. From the Menu bar, select Run → Edit Configurations. If no item is listed in left-hand listbox, click the green + sign and select “Application”. Enter "BoardBuilder" in the Name textbox and “VASL.BoardBuilder” in the Main Class textbox.
 1. Enter "boards/src BoardsOut" in the Program Arguments textbox.
@@ -19,4 +19,4 @@ When running BoardBuilder will create a board archive file for each board with a
 
 Once BoardBuilder has finished it will automatically terminate. You will be able to view the BoardsOut project directory from within the IDE. These files can be accessed outside of the IDE using your computer's file management tools (i.e. File Explorer) to complete the steps described in the [Creating, adding LOS data to, and Updating Boards in the Age of Automatic Board Synchronization](<https://github.com/vasl-developers/vasl/wiki/Creating,-adding-LOS-data-to,-and-Updating-Boards-in-the-Age-of-Automatic-Board-Synchronization>).
 
-In this standard configuration, BoardBuilder will build all boards in the boards/src directory everytime it runs. It is possible to limit building to one board. To do so, add the board name (in the format bdXX) after "boards/src BoardsOut" in the Program Arguments textbox (eg. "boards/src BoardsOut bd37".
+In this standard configuration, BoardBuilder will build all boards in the boards/src directory everytime it runs. It is possible to limit building to one board. To do so, add the board name (in the format bdXX) after "boards/src BoardsOut" in the Program Arguments textbox (eg. "boards/src BoardsOut bd37").
