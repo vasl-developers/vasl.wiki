@@ -1,3 +1,6 @@
+_**This page represents an abridged description of how to install and use the necessary tools to enable working with the VASL code. It is also somewhat dated in terms of version references. A more complete set of instructions is available via the GettingStartedWithVASLDevelopment.docx in the vasl/dev documentation directory on GitHub.  **_
+
+
 # Required software
 
 Install JDK 1.7. The JRE that comes with VASSAL is not sufficient for compiling the code. Make sure that the JAVA_HOME variable is set in your system environment and is pointing to the correct directory.
