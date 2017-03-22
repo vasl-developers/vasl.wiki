@@ -71,7 +71,7 @@ Adding LOSData to a board begins with an already existing board archive file (bd
 1. Save the board archive file from within the LOS-GUI program. At this step a LOSData file is created and automatically added to the VASL board file.
 1. Extract the LOSData file from the board archive file by: (1) renaming the board archive file to bdXX.zip and then using normal .zip extraction processes. 
 1. Add the LOSData file  to the board folder file in the VASL code repository at github.com/vasl-developers/vasl/develop/boards/src, using the procedures for updating an existing board described above. To enable auto-syncing, be sure update the board version numbers in the boardmetadata.xml file as described above.  
-1. Compile/build the board file by using BoardBuilder. See separate instructions on the Wiki for using Boardbuilder. 
+1. Compile/build the board file by using BoardBuilder. See separate [instructions](https://github.com/vasl-developers/vasl/wiki/Using-BoardBuilder) on the Wiki for using Boardbuilder. 
 1. Place a copy of the updated VASL board file into the VASL board repository at  github.com/vasl-developers/vasl-boards-extensions/boards.
 1. Update the board version document named “v5boardVersions.txt” file in the VASL code repository /boards directory.
 1. Step 7 must be completed before step 8 and the two should be done in close succession.
