@@ -40,7 +40,7 @@ In addition, map elves are asked to place the layered file (PSD/XCF) used in the
 For both new and updated boards, once all of the necessary files are in the board folder in the /src directory of the cloned copy of the VASL code repository, push the new/updated files up to GitHub, following the instructions found in "GettingStartedWithVASLDevelopment.docx". 
 
 **# 2. Create the VASL Board file**	
-Compile/build (the terms are interchangeable), the board file by using BoardBuilder. See separate instructions on the Wiki for using Boardbuilder. Using BoardBuilder ensures that only the necessary files are included in the board archive file (bdXX) thus minimizing file size and improving performance for VASL users.  
+Compile/build (the terms are interchangeable), the board file by using BoardBuilder. See separate [instructions](https://github.com/vasl-developers/vasl/wiki/Using-BoardBuilder) on the Wiki for using Boardbuilder. Using BoardBuilder ensures that only the necessary files are included in the board archive file (bdXX) thus minimizing file size and improving performance for VASL users.  
 
 **# 3. Copy the VASL Board file to support Automatic Board Synchronization**
 Place a copy of the VASL Board file created in step 2 into the VASL board repository at  github.com/vasl-developers/vasl-boards-extensions/boards. This can be done by:
