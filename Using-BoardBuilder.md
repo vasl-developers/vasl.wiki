@@ -19,3 +19,4 @@ When running BoardBuilder will create a board archive file for each board with a
 
 Once BoardBuilder has finished it will automatically terminate. You will be able to view the BoardsOut project directory from within the IDE. These files can be accessed outside of the IDE using your computer's file management tools (i.e. File Explorer) to complete the steps described in the [Creating, adding LOS data to, and Updating Boards in the Age of Automatic Board Synchronization](<https://github.com/vasl-developers/vasl/wiki/Creating,-adding-LOS-data-to,-and-Updating-Boards-in-the-Age-of-Automatic-Board-Synchronization>).
 
+In this standard configuration, BoardBuilder will build all boards in the boards/src directory everytime it runs. It is possible to limit building to certain boards. To do so, . . . (still to be added - Doug Rimmer)
