@@ -65,16 +65,16 @@ ADDING LOSDATA TO A BOARD
 
 Adding LOSData to a board begins with an already existing board archive file (bdXX) and involves the following steps, which are very similar to those in the proceeding section with one major addition covered by steps 2-4 below.
  
-1.	Obtain a VASL board archive file from the VASL board repository at github.com/vasl-developers/vasl-boards-extensions/boards. 
-2.	Open the VASL board archive file using the LOS-GUI program which is available from the VASL repository on GitHub.  
-3.	The LOS-GUI program uses the boardmetadata.xml file and the map .gif file contained in the VASL board archive file to automatically generate most of the LOS data required.  Add any missing data or correct errors by using the LOS-GUI functionality. 
-4.	Save the board archive file from within the LOS-GUI program. At this step a LOSData file is created and automatically added to the VASL board file.
-5.      Extract the LOSData file from the board archive file by: (1) renaming the board archive file to bdXX.zip and then using normal .zip extraction processes. 
-6.	Add the LOSData file  to the board folder file in the VASL code repository at github.com/vasl-developers/vasl/develop/boards/src, using the procedures for updating an existing board described above. To enable auto-syncing, be sure update the board version numbers in the boardmetadata.xml file as described above.  
-7.	Compile/build the board file by using BoardBuilder. See separate instructions on the Wiki for using Boardbuilder. 
-8.	Place a copy of the updated VASL board file into the VASL board repository at  github.com/vasl-developers/vasl-boards-extensions/boards.
-9.	Update the board version document named “v5boardVersions.txt” file in the VASL code repository /boards directory.
-10.	Step 7 must be completed before step 8 and the two should be done in close succession.
-11.     Place a copy of the updated VASL board file into the vasl-website repository, following the instructions above.
+1. Obtain a VASL board archive file from the VASL board repository at github.com/vasl-developers/vasl-boards-extensions/boards. 
+1. Open the VASL board archive file using the LOS-GUI program which is available from the VASL repository on GitHub.  
+1. The LOS-GUI program uses the boardmetadata.xml file and the map .gif file contained in the VASL board archive file to automatically generate most of the LOS data required.  Add any missing data or correct errors by using the LOS-GUI functionality. 
+1. Save the board archive file from within the LOS-GUI program. At this step a LOSData file is created and automatically added to the VASL board file.
+1. Extract the LOSData file from the board archive file by: (1) renaming the board archive file to bdXX.zip and then using normal .zip extraction processes. 
+1. Add the LOSData file  to the board folder file in the VASL code repository at github.com/vasl-developers/vasl/develop/boards/src, using the procedures for updating an existing board described above. To enable auto-syncing, be sure update the board version numbers in the boardmetadata.xml file as described above.  
+1. Compile/build the board file by using BoardBuilder. See separate instructions on the Wiki for using Boardbuilder. 
+1. Place a copy of the updated VASL board file into the VASL board repository at  github.com/vasl-developers/vasl-boards-extensions/boards.
+1. Update the board version document named “v5boardVersions.txt” file in the VASL code repository /boards directory.
+1. Step 7 must be completed before step 8 and the two should be done in close succession.
+1. Place a copy of the updated VASL board file into the vasl-website repository, following the instructions above.
 
 At this stage the process is complete. All of the source files are stored in the VASL code repository boards/src directory. The compiled VASL board archive file is in the VASL board repository /boards directory. VASL 6.3 and higher will use this repository to automatically check for updates of the board and download them when VASL users select the board for use in a scenario. Plus, the VASL board archive file is in the repository that feeds the vasl.info website, allowing gamers not using VASL 6.3 and higher to update to the latest version of the boards by downloading the boards from http://vasl.info.  
