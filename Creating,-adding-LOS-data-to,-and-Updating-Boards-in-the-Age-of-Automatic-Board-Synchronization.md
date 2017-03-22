@@ -57,7 +57,7 @@ After placing the VASL Board file in the VASL board repository on GitHub, update
 **# 4. Add/Update the VASL Board file on the Vasl.info website**
 Wrap the VASL Board file created in step 2 in a .zip file with the same name (i.e. bdXX.zip). Note, this is not the same as adding a .zip suffix to the VASL Board file name. You need to zip the VASL Board file into a .zip file. 
 
-Place the bdXX.zip file into the vasl-website repository. This should be able to be done using the same process as outlined in step 3, using the vasl-website master as the starting point. After adding the bdXX.zip file to their cloned copy of vasl-website, map elves must update the vasl-website/boards/versions.json document to include the new board version number. If adding a new board, it is also necessary to edit the boards.htm file found in the vasl-website top level directory, by adding a reference to the new board using the existing board references as a template: td><a href="boards/bd18.zip" rel="nofollow">bd&nbsp;18</a><sub class="version 18"></sub></td. 
+Place the bdXX.zip file into the vasl-website repository. This should be able to be done using the same process as outlined in step 3, using the vasl-website master as the starting point. After adding the bdXX.zip file to their cloned copy of vasl-website, map elves must update the vasl-website/boards/versions.json document to include the new board version number. If adding a new board, it is also necessary to edit the boards.htm file found in the vasl-website top level directory, by adding a reference to the new board using the existing board references as a template. 
 
 Steps 1-4 above need to be completed in order for the new/updating board to available on the website and via automatic board synchronization. 
 
