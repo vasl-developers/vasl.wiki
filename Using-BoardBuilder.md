@@ -8,7 +8,7 @@ Once the VASL code repository is installed on a local machine, it is necessary t
 
 1. From the Menu bar, select Run → Edit Configurations. If no item is listed in left-hand listbox, click the green + sign and select “Application”. Enter "BoardBuilder" in the Name textbox and “VASL.BoardBuilder” in the Main Class textbox.
 1. Enter "boards/src BoardsOut" in the Program Arguments textbox.
-1.  
+ 
 1. Ensure that the Working Directory textbox refers to the folder where the current project is located. If not, type in the folder name or navigate to it using the Directory button beside the textbox. Select an option from the dropdown list for the classpath of module: use the one that resembles your project name, do not use 'test'.
 
 1. Click OK to save the configuration and close the dialogue box. 
