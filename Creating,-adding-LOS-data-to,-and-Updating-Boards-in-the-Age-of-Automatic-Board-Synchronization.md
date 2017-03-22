@@ -1,6 +1,6 @@
 INTRO
 
-This page describes the process for adding newly created (or updated) VASL boards to the VASL system, including the addition of LOSData to enable LOS checking. It includes all of the steps required to ensure that new boards can be accessed by the automatic board synchronization feature contained in VASL 6.3.x and higher. In addition, it describes the process for manually adding/updating boards on http://vasl.info/.
+This page describes the process for adding newly created (or updated) VASL boards to the VASL system, including the addition of LOSData to enable LOS checking. It includes all of the steps required to ensure that new boards can be accessed by the automatic board synchronization feature contained in VASL 6.3.x and higher. In addition, it describes the process for adding/updating boards on http://vasl.info/.
  
 This page does not describe the process for creating new VASL maps using graphical tools. Instructions for doing so are found elsewhere.
  
@@ -33,12 +33,14 @@ CREATING OR UPDATING VASL BOARDS
 Map elves create a VASL board file as the output of the map-making process. Having first created all of the mandatory and optional files required (with the exception of the LOSData file which is not created at this stage), a number of steps are necessary to create the board file and add it to the VASL system:
 
 **# 1. Add/Update Board files to VASL Code Repository**
-Add all of the required files to a .zip file and place it in the VASL code repository at github.com/vasl-developers/vasl/develop/boards/src.  If updating an existing board, map elves should clone a copy of the VASL code repository. They will use the code repository to obtain the existing board files from the /src directory.  Using those files, map elves can make changes to the board. They should then update the board files in the VASL code repository. 
+Map elves should first clone a copy of the VASL code repository. Instructions for doing so are included in the "GettingStartedWithVASLDevelopment.docx" document found at github.com/vasl-developers/vasl/dev documentation/. For new board, create a folder named using the standard board name (i.e. bdXX) in the vasl/src directory of the cloned copy of the VASL code repository. Add all of the required files to this folder. If updating an existing board, use the cloned copy of the code repository to obtain the existing board files from the /src directory.  Using those files, map elves can make changes to the board. When updating an existing board, map elves should bump the board version number found in the boardmetadata.xml file in the board folder, in order to enable the auto-syncing functionality to work. 
 
-In addition, map elves are asked to place the layered file (PSD/XCF) used in the map-making process into the .Zip file in the VASL code repository /src directory along with the required files. This would include the matching layered file for each of the .gif files in the board. 
+In addition, map elves are asked to place the layered file (PSD/XCF) used in the map-making process into the folder in the /src directory along with the required files. This would include the matching layered file for each of the .gif files in the board.
+
+For both new and updated boards, once all of the necessary files are in the board folder in the /src directory of the cloned copy of the VASL code repository, push the new/updated files up to GitHub, following the instructions found in "GettingStartedWithVASLDevelopment.docx". 
 
 **# 2. Create the VASL Board file**	
-Compile/build (the terms are interchangeable), the board file manually or by using BoardBuilder. See separate instructions on the Wiki for using Boardbuilder. The layered files included in the .zip file in step 1 should not be included in the VASL board file produced in this step. 
+Compile/build (the terms are interchangeable), the board file by using BoardBuilder. See separate instructions on the Wiki for using Boardbuilder. Using BoardBuilder ensures that only the necessary files are included in the board archive file (bdXX) thus minimizing file size and improving performance for VASL users.  
 
 **# 3. Copy the VASL Board file to support Automatic Board Synchronization**
 Place a copy of the VASL Board file created in step 2 into the VASL board repository at  github.com/vasl-developers/vasl-boards-extensions/boards. This can be done by:
@@ -48,30 +50,31 @@ Place a copy of the VASL Board file created in step 2 into the VASL board reposi
 * 4. pushing the update to GitHub using SourceTree
 * 5. merging the branch of vasl-boards-extensions into master
 
-After placing the VASL Board file in the VASL board repository, update the board version document named “v5boardVersions.txt” file in the VASL code repository /boards directory to add the new version number of the board. This should be done in close succession to placing a copy of the VASL Board file into the VASL board repository.
+Detailed instructions for the above steps are very similar to those for cloning/updating the VASL code repository referred to in step 1 and can be found in the "GettingStartedWithVASLDevelopment.docx".
+
+After placing the VASL Board file in the VASL board repository on GitHub, update the board version document named “v5boardVersions.txt” file in the VASL code repository /boards directory to add the new version number of the board. This should be done in close succession to placing a copy of the VASL Board file into the VASL board repository.
 
 **# 4. Add/Update the VASL Board file on the Vasl.info website**
-Wrap the VASL Board file created in step 2 in a .zip file with the same name. Note, this is not the same as adding a .zip suffix to the VASL Board file name. You need to zip the VASL Board file into a .zip file. 
+Wrap the VASL Board file created in step 2 in a .zip file with the same name (i.e. bdXX.zip). Note, this is not the same as adding a .zip suffix to the VASL Board file name. You need to zip the VASL Board file into a .zip file. 
 
-Place the .zip file into the vasl-website repository. This should be able to be done using the same process as outlined in step 4, using the vasl-website master as the starting point. There may be other ways to do this manually.
+Place the bdXX.zip file into the vasl-website repository. This should be able to be done using the same process as outlined in step 3, using the vasl-website master as the starting point. After adding the bdXX.zip file to their cloned copy of vasl-website, map elves must update the vasl-website/boards/versions.json document to include the new board version number. If adding a new board, it is also necessary to edit the boards.htm file found in the vasl-website top level directory, by adding a reference to the new board using the existing board references as a template: "<td><a href="boards/bd18.zip" rel="nofollow">bd&nbsp;18</a><sub class="version 18"></sub></td>". 
 
-Update the vasl-website/boards/versions.json document to include the new board version. 
-
-All 4 steps above need to be completed in order for the new/updating board to available on the website and via automatic board synchronization. 
+Steps 1-4 above need to be completed in order for the new/updating board to available on the website and via automatic board synchronization. 
 
 ADDING LOSDATA TO A BOARD 
 
-Adding LOSData to a board begins with an already existing board file and involves the following steps, which are very similar to those in the proceeding section with one major addition covered by steps 2-4.
+Adding LOSData to a board begins with an already existing board archive file (bdXX) and involves the following steps, which are very similar to those in the proceeding section with one major addition covered by steps 2-4 below.
  
-1.	Obtain a VASL board file from the VASL board repository at github.com/vasl-developers/vasl-boards-extensions/boards. 
-2.	Open the VASL board file using the LOS-GUI program that is part of the VASL code repository. 
-3.	The LOS-GUI program uses the boardmetadata.xml file and the map .gif file contained in the VASL board file to automatically generate most of the LOS data required.  Add any missing data or correct errors by using the LOS-GUI functionality. 
-4.	Save the board file from with the LOS-GUI program. At this step a LOSData file is created and automatically added to the VASL board file. 
-5.	Add the LOSData file  to the board .zip file in the VASL code repository in the at github.com/vasl-developers/vasl/develop/boards/src.  
-6.	Compile/build the board file by using BoardBuilder. See separate instructions on the Wiki for using Boardbuilder. 
-7.	Place a copy of the updated VASL board file into the VASL board repository at  github.com/vasl-developers/vasl-boards-extensions/boards.
-8.	Update the board version document named “v5boardVersions.txt” file in the VASL code repository /boards directory.
-9.	Step 7 must be completed before step 8 and the two should be done in close succession.
-10.     Place a copy of the updated VASL board file into the vasl-website repository.
+1.	Obtain a VASL board archive file from the VASL board repository at github.com/vasl-developers/vasl-boards-extensions/boards. 
+2.	Open the VASL board archive file using the LOS-GUI program which is available from the VASL repository on GitHub.  
+3.	The LOS-GUI program uses the boardmetadata.xml file and the map .gif file contained in the VASL board archive file to automatically generate most of the LOS data required.  Add any missing data or correct errors by using the LOS-GUI functionality. 
+4.	Save the board archive file from within the LOS-GUI program. At this step a LOSData file is created and automatically added to the VASL board file.
+5.      Extract the LOSData file from the board archive file by: (1) renaming the board archive file to bdXX.zip and then using normal .zip extraction processes. 
+6.	Add the LOSData file  to the board folder file in the VASL code repository at github.com/vasl-developers/vasl/develop/boards/src, using the procedures for updating an existing board described above. To enable auto-syncing, be sure update the board version numbers in the boardmetadata.xml file as described above.  
+7.	Compile/build the board file by using BoardBuilder. See separate instructions on the Wiki for using Boardbuilder. 
+8.	Place a copy of the updated VASL board file into the VASL board repository at  github.com/vasl-developers/vasl-boards-extensions/boards.
+9.	Update the board version document named “v5boardVersions.txt” file in the VASL code repository /boards directory.
+10.	Step 7 must be completed before step 8 and the two should be done in close succession.
+11.     Place a copy of the updated VASL board file into the vasl-website repository, following the instructions above.
 
-At this stage the process is complete. All of the source files are stored in the VASL code repository boards/src directory. The compiled VASL board file is in the VASL board repository /boards directory. VASL 6.3 and higher will use this repository to automatically check for updates of the board and download them when VASL users select the board for use in a scenario. Plus, the VASL board file is in the repository that feed the vasl.info website, allowing gamers not using VASL 6.3 and higher to update to the latest version of the boards by downloading the boards from http://vasl.info.  
+At this stage the process is complete. All of the source files are stored in the VASL code repository boards/src directory. The compiled VASL board archive file is in the VASL board repository /boards directory. VASL 6.3 and higher will use this repository to automatically check for updates of the board and download them when VASL users select the board for use in a scenario. Plus, the VASL board archive file is in the repository that feeds the vasl.info website, allowing gamers not using VASL 6.3 and higher to update to the latest version of the boards by downloading the boards from http://vasl.info.  
