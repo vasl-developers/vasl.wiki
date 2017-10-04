@@ -12,7 +12,9 @@ A VASL board must contain the following files:
 2.	A file named boardmetadata.xml, which is an .xml file following a prescribed structure. See example for details.
 3.	A file named data which is a .txt file with the .txt extension removed from the name. It follows a prescribed structure:
 Version x.x
+
 Comments, such as who created the board graphic or updated it can be added on a separate line and should be proceed by “//”.
+
 4.	Four additional txt files, all without the .txt extension in their name, named “colors”, “colorSSR”, “overlaySSR”, and “SSRControls”. These files are used to govern terrain transformations on the map when being used in VASL. They are all created during the map-making process, following the requirements set out for them. 
 In addition, a VASL board may contain the following files:
 5.	A number of additional .gif files representing overlay files specific to the board. The map-making process includes directions on creating and naming these files. 
