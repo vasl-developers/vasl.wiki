@@ -55,6 +55,7 @@ For gamers not using VASL 6.3 and higher, updating to the latest version of the 
 2.	enclose any new or updated bd files in a zip file. Note: it is not sufficient to add a .zip prefix and a bdXX file (which is in fact already a zip file). You must zip the bdXX file itself, which should end up with the name bxXX.zip. 
 3.	add the zip files of any new or updated boards to the boards directory of the cloned branch of vasl-developers/vasl-website created in step 1.
 4.	update the version numbers of these new or updated boards in the versions.json file in that same boards directory
+5.	When adding new boards it is also necessary to edit the .htm file associated with the board publisher. For MMP non-HASL boards this is the board.htm file; for MMP HASL boards and TPP boards this is the other.htm file. Both files are found in the top level directory of the website branch. 
 5.	commit local changes made in steps 3 and 4 to the branch on GitHub created in step 1
 6.	create a pull request for your branch to get merged into the main trunk (gh-pages)
  
