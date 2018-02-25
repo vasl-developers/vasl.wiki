@@ -56,6 +56,6 @@ For gamers not using VASL 6.3 and higher, updating to the latest version of the 
 3.	add the zip files of any new or updated boards to the boards directory of the cloned branch of vasl-developers/vasl-website created in step 1.
 4.	update the version numbers of these new or updated boards in the versions.json file in that same boards directory
 5.	When adding new boards it is also necessary to edit the .htm file associated with the board publisher. For MMP non-HASL boards this is the board.htm file; for MMP HASL boards and TPP boards this is the other.htm file. Both files are found in the top level directory of the website branch. Edit the file by adding new lines for each board according to the existing .htm pattern.
-5.	commit local changes made in steps 3 and 4 to the branch on GitHub created in step 1
+5.	commit local changes made in steps 3 and 4 (and 5 if required) to the branch on GitHub created in step 1
 6.	create a pull request for your branch to get merged into the main trunk (gh-pages)
  
