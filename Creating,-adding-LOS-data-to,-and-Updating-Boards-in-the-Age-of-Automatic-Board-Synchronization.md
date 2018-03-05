@@ -9,7 +9,7 @@ The automatic board synchronization feature in VASL, introduced in version 6.3 u
 VASL board files (or boardarchive files as they are often called) are .zip files with the extension .zip removed from the file name. (for example, bd20 is bd20.zip without the .zip extension). As such, a VASL board file is a collection of other files, including the map graphic, all of which are required for the board to function properly in VASL.
 A VASL board must contain the following files:
 1.	A .gif file which is the actual graphical image of the map (for example, bd20.gif). The name of the .gif file should follow the pattern “bd” & yourboardname & “.gif”.
-2.	A file named boardmetadata.xml, which is an .xml file following a prescribed structure. See [example](vasl/dev documentation/BoardMetadata - sample.xml) for details.
+2.	A file named boardmetadata.xml, which is an .xml file following a prescribed structure. See [example](https://github.com/vasl-developers/vasl/dev documentation/BoardMetadata - sample.xml) for details.
 3.	A file named data which is a .txt file with the .txt extension removed from the name. It follows a prescribed structure:
 Version x.x
 
