@@ -35,7 +35,7 @@ Updating an existing board involves the same steps, but first, map elves should 
 Using those files, map elves can make changes to the board. They should then use steps 1 to 4 above to update the board files in the VASL code repository and VASL board repository as appropriate. 
 
 **ADDING LOSDATA TO A BOARD** 
-Adding LOSData to a board begins with an already existing board file and involves the following steps, which are very similar to those in the prceeding section with one major addition. 
+Adding LOSData to a board begins with an already existing board file and involves the following steps, which are very similar to those in the preceding section with one major addition. 
 1.	Obtain a VASL board file from the VASL board repository at github.com/vasl-developers/vasl-boards-extensions/boards. 
 2.	Open the VASL board file using the LOS-GUI program that is part of the VASL code repository. 
 3.	The LOS-GUI program uses the boardmetadata.xml file and the map .gif file contained in the VASL board file to automatically generate most of the LOS data required.  Add any missing data or correct errors by using the LOS-GUI functionality. 
