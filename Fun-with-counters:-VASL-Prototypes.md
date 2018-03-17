@@ -1,0 +1,23 @@
+This is a first effort to create a page that usefully describes VASL prototypes used in VASL counters. 
+
+Initially, I have thrown out a bare bones structure for the page and linked a number of relevant documents. Feel free to edit the structure and add thoughts, ideas, documents that you have.
+
+Doug
+
+Section 1 The Purpose and Use of Prototypes in counter making
+
+Section 2 Current VASL Prototypes
+
+Detailed description of existing prototypes
+
+Section 3 Hierarchy of Prototypes
+
+Description of how various prototypes are linked together to form counters
+
+Section 4 Problems and Issues
+
+Section 5 Reference material
+
+This section should disappear as the information in the documents below gets integrated into the above sections.
+
+VASL Prototypes: an inheritance tree view
