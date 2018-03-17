@@ -20,10 +20,10 @@ Description of how various prototypes are linked together to form counters
 
 This section should disappear as the information in the documents below gets integrated into the above sections.
 
-[VASL Prototypes](https://github.com/vasl-developers/vasl/files/1818695/VASL.Prototypes.pdf): an inheritance tree view
+[VASL Prototypes](https://github.com/vasl-developers/vasl/files/1818695/VASL.Prototypes.pdf): an inheritance tree view by Doug Rimmer (2018). This .pdf provides a view of all the prototypes contained in the VASL Game Piece Prototype Definitions folder visible when you choose Edit Module in VASSAL (using VASL6.4.1). It shows the traits contained within each prototype, including other prototypes inherited by the prototype being viewed.  
 
-[VASL counter traits and prototypes](https://github.com/vasl-developers/vasl/files/1667735/VASL.counter.traits.and.prototypes.pptx) by Tom Repetti 
+[VASL counter traits and prototypes](https://github.com/vasl-developers/vasl/files/1667735/VASL.counter.traits.and.prototypes.pptx) by Tom Repetti. This powerpoint provides a high-level schematic of prototypes used in VASL, including the inheritence relationships. 
 
-[Prototype issues and actions required](https://github.com/vasl-developers/vasl/files/1667729/Prototypes.xlsx) required by Tom Repetti
+[Prototype issues and actions required](https://github.com/vasl-developers/vasl/files/1667729/Prototypes.xlsx) by Tom Repetti. This spreadsheet lists a number of previously identified issues with VASL counters; it is uncertain whether or not any of these issues have already been addressed. 
 
-[Readable buildFile](https://github.com/vasl-developers/vasl/files/1667738/HR.buildFile.txt) by Tom Repetti
+[Readable buildFile](https://github.com/vasl-developers/vasl/files/1667738/HR.buildFile.txt) by Tom Repetti. Without being 100% certain, it appears that this text file lists all of the counters (at what point in time?) that appear in the VASL buildFile, and the traits associated with them. Further clarification of this is required to understand exactly what this file represents (and how it might be useful). 
