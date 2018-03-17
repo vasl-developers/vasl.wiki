@@ -4,19 +4,19 @@ Initially, I have thrown out a bare bones structure for the page and linked a nu
 
 Doug
 
-Section 1 The Purpose and Use of Prototypes in counter making
+**Section 1 The Purpose and Use of Prototypes in counter making**
 
-Section 2 Current VASL Prototypes
+**Section 2 Current VASL Prototypes**
 
 Detailed description of existing prototypes
 
-Section 3 Hierarchy of Prototypes
+**Section 3 Hierarchy of Prototypes**
 
 Description of how various prototypes are linked together to form counters
 
-Section 4 Problems and Issues
+**Section 4 Problems and Issues**
 
-Section 5 Reference material
+**Section 5 Reference material**
 
 This section should disappear as the information in the documents below gets integrated into the above sections.
 
