@@ -15,6 +15,20 @@ Detailed description of existing prototypes
 Description of how various prototypes are linked together to form counters
 
 **Section 4 Problems and Issues**
+The following inconsistencies were identified by Doug Rimmer when preparing his VASL Prototypes document. These are not necessarily errors and may be valid to enable required distinctions between counters (especially from one nationality to another). They may be a useful starting point for creating a deeper understanding of the current structure and linkage of VASL prototypes. 
+
+Why is prototype DBUnit inherited by geINF and ruINF? It is not present in any other xxINF for any other nationality.
+Why is prototype DBUnit inherited by geCRW and ruCRW? It is not present in any other xxCRW for any other nationality.
+Why is prototype DBUnit inherited by geLDR and ruLDR? It is not present in any other xxLDR for any other nationality.
+Why is prototype DBUnit inherited by geLDR1 and ruLDR1? It is not present in any other xxLDR1 for any other nationality.
+Why is prototype DBUnit inherited by geCTtur, geOTtur, geOTturF, ruCTtur, and ruOTtur ? It is not present in any other xxCTtur or xxOTtur for any other nationality. 
+
+Why does prototype CRWmark have  the trait "Layer – mofan"?  INFmark and LDRmark have "Layer – FAN".
+Why does prototype LDRmark have the trait "Report Action (Ctrl V)" which is SQ/HS? LDRmark1 has "Report Action (Ctrl V, Ctrl E, Ctrl Q)". 
+Why does prototype geOTturF exist? It is identical to geOTtur.
+Why does prototype Unit58v not report Wreck in chatter when CTRL-F applied? It is missing the Report Action trait required. Prototype Unit58vw does contain this trait.
+Why does prototype Unit58c not contain CTRL-F?
+Why does prototype amCRW have the trait "Trigger Action - +1 brk ML vs IT?" 
 
 **Section 5 Reference material**
 
