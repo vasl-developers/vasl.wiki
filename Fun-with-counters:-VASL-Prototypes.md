@@ -20,4 +20,5 @@ Section 5 Reference material
 
 This section should disappear as the information in the documents below gets integrated into the above sections.
 
-VASL Prototypes: an inheritance tree view
+[VASL Prototypes](https://github.com/vasl-developers/vasl/files/1818695/VASL.Prototypes.pdf): an inheritance tree view
+
