@@ -25,3 +25,5 @@ This section should disappear as the information in the documents below gets int
 [VASL counter traits and prototypes](https://github.com/vasl-developers/vasl/files/1667735/VASL.counter.traits.and.prototypes.pptx) by Tom Repetti 
 
 [Prototype issues and actions required](https://github.com/vasl-developers/vasl/files/1667729/Prototypes.xlsx) required by Tom Repetti
+
+[Readable buildFile](https://github.com/vasl-developers/vasl/files/1667738/HR.buildFile.txt) by Tom Repetti
