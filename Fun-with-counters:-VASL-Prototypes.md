@@ -39,7 +39,17 @@ Why does prototype Unit58c not contain CTRL-F?
 
 Why does prototype amCRW have the trait "Trigger Action - +1 brk ML vs IT?" 
 
-**Section 5 Reference material**
+**Section 5 The Way Forward**
+
+How best to keep prototype documentation current?
+
+How to manage future changes to prototypes, both adding new ones and changing existing ones?
+
+What opportunities exist to improve the existing prototype structure? 
+
+Who is using the prototypes and can we make them easier/simpler to use?
+
+**Section 6 Reference material**
 
 This section should disappear as the information in the documents below gets integrated into the above sections.
 
