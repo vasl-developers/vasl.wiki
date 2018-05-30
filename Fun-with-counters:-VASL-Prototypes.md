@@ -16,19 +16,21 @@ Description of how various prototypes are linked together to form counters
 
 **Section 4 Problems and Issues**
 
-**Edited by Doug Rimmer, starting May 30, 2018 to propose resolution of these items and those listed in Tom Repetti's "Prototype issues and actions required" document from Section 6. **
+**Edited by Doug Rimmer, starting May 30, 2018 to propose resolution of these items and those listed in Tom Repetti's "Prototype issues and actions required" document from Section 6.**
 
 The following inconsistencies were identified by Doug Rimmer when preparing his VASL Prototypes document. These are not necessarily errors and may be valid to enable required distinctions between counters (especially from one nationality to another). They may be a useful starting point for creating a deeper understanding of the current structure and linkage of VASL prototypes. 
 
-Why is prototype DBUnit inherited by geINF and ruINF? It is not present in any other xxINF for any other nationality.
+* Why is prototype DBUnit inherited by geINF and ruINF? It is not present in any other xxINF for any other nationality. 
 
-Why is prototype DBUnit inherited by geCRW and ruCRW? It is not present in any other xxCRW for any other nationality.
+* Why is prototype DBUnit inherited by geCRW and ruCRW? It is not present in any other xxCRW for any other nationality.
 
-Why is prototype DBUnit inherited by geLDR and ruLDR? It is not present in any other xxLDR for any other nationality.
+* Why is prototype DBUnit inherited by geLDR and ruLDR? It is not present in any other xxLDR for any other nationality.
 
-Why is prototype DBUnit inherited by geLDR1 and ruLDR1? It is not present in any other xxLDR1 for any other nationality.
+* Why is prototype DBUnit inherited by geLDR1 and ruLDR1? It is not present in any other xxLDR1 for any other nationality.
 
-Why is prototype DBUnit inherited by geCTtur, geOTtur, geOTturF, ruCTtur, and ruOTtur ? It is not present in any other xxCTtur or xxOTtur for any other nationality. 
+* Why is prototype DBUnit inherited by geCTtur, geOTtur, geOTturF, ruCTtur, and ruOTtur ? It is not present in any other xxCTtur or xxOTtur for any other nationality. 
+
+**Response:** DBUnit is needed to support Double Blind functionality which is in development mode and thus not applied to all nationalities. Leave all DBUnit prototypes in place. 
 
 Why does prototype CRWmark have  the trait "Layer – mofan"?  INFmark and LDRmark have "Layer – FAN".
 
