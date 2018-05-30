@@ -50,6 +50,8 @@ Items from Prototype issues and actions required:
 
 **TR2**: Create -na- types that are greyed out because they don't exist yet? Ex: will Hakaa Palle use Finnish vehicles? **Response**: Overtaken by events. No action required
 
+**TR3**: Are -na-LDR prototypes used? Do we use LDRmark or LDRmark1 or both? **Response**: According to Tom's document, the only counters that use the -na-LDR prototypes are the blank 1/2 counters in the middle top of the 9 counters under the ? Tab of each nationality. Leaders use LDR1. We should remove -na-LDR and LDRmark prototypes; then remove the "1" from the -na-LDR1 and LDRmark1 prototypes.
+
 **Section 5 The Way Forward**
 
 How best to keep prototype documentation current?
