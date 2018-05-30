@@ -46,7 +46,9 @@ Why does prototype amCRW have the trait "Trigger Action - +1 brk ML vs IT?"
 
 Items from Prototype issues and actions required:
 
-**TR1**: Remove the Basic Piece trait from all prototypes: <na>LDR, <na>LDR1, ssGES, geGES, jaHRO, brLDRp1, brLDRp, brLDRo, brLDRo1. **Response**: Agree this should be done.
+**TR1**: Remove the Basic Piece trait from all prototypes: -na-LDR, -na-LDR1, ssGES, geGES, jaHRO, brLDRp1, brLDRp, brLDRo, brLDRo1. **Response**: Agree this should be done.
+
+**TR2**: Create -na- types that are greyed out because they don't exist yet? Ex: will Hakaa Palle use Finnish vehicles? **Response**: Overtaken by events. No action required
 
 **Section 5 The Way Forward**
 
