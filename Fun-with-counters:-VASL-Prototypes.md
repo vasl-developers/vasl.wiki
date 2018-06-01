@@ -65,6 +65,23 @@ Items from Prototype issues and actions required (while many of these require no
 **TR9**: What uses -na-OTntCAR? **Response**: Carriers, which are always CE. No action required.
 
 **TR10**: Is it necessary to have nationality-specific wrecks -na-WRK? **Response**:Nothing to suggest that it is necessary, however no evident problem exists. Recommend no action required.
+
+**TR11**: What command step-reduces IJA MMC? **Response**: Ctrl-S. No action required.
+
+**TR12**: Is jaSQ/jaHS used? Shouldn't they both be just jaMMC, which is normal INFmark but lets ctrl-F step reduce? **Response**: Yes, JA squads use jaSQ and jaHS use jaHS. Recommend no action required.
+
+**TR13**: What do heroes use? What uses Hero and HROmark? **Response**: Heroes = prototype wound1, unit, and HROmark. Nobody uses the prototype Hero. Recommend deleting prototype Hero.
+
+**TR14**: We have Wound1; is there just a "wound"? And how does it get used? **Response**: no "wound" prototype. All Leaders and Heroes have Wound1 prototypes. No action required. 
+
+**TR15**: What uses repV? **Response**: repV is used to report on ctrl-V for weapons that can be dm'd. No action required.
+
+**TR16**: what uses Trail? **Response**: Other > Map > Control has four 1/2" colored (red, yellow, blue, green) counters. When moved, they leave a semi-transparent colored circle in the hex just exited. No action required.
+ 
+
+
+
+
  
 
 **Section 5 The Way Forward**
