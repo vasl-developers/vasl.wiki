@@ -54,6 +54,10 @@ Items from Prototype issues and actions required:
 
 **TR4**: Motion should be included in the Unit58v prototype. **Response**: It would need to be included in Unit58vw as well. At present, Motion is included in the layer of prototypes that utilize the Unit58v and Unit58vw prototypes. It would need to be taken out of each of them. Propose no action at this time; a lot of work for little gain. 
 
+**TR5**: Hindrance is a good candidate for splitting Unit58v into Hindrance Types (AFVs) vs Non Hindrance Types (Trucks and...) Response: At present, a Hindrance trait is included in the layer of prototypes that utilize the Unit58v and Unit58vw prototypes. This layer already has separate prototypes for vehicle types which provide a hindrance and those that don't. Propose no action at this time; a lot of work for little gain. 
+
+**TR6**: What is Hindrance = true used for? **Response**: LOS. No action required.
+
 **Section 5 The Way Forward**
 
 How best to keep prototype documentation current?
