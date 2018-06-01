@@ -50,7 +50,7 @@ Items from Prototype issues and actions required (while many of these require no
 
 **TR2**: Create -na- types that are greyed out because they don't exist yet? Ex: will Hakaa Palle use Finnish vehicles? **Response**: Overtaken by events. No action required
 
-**TR3**: Are -na-LDR prototypes used? Do we use LDRmark or LDRmark1 or both? **Response**: According to Tom's document, the only counters that use the -na-LDR prototypes are the blank 1/2 counters in the middle top of the 9 counters under the ? Tab of each nationality. Leaders use LDR1. We should remove -na-LDR and LDRmark prototypes; then remove the "1" from the -na-LDR1 and LDRmark1 prototypes.
+**TR3**: Are -na-LDR prototypes used? Do we use LDRmark or LDRmark1 or both? **Response**: According to Tom's document, the only counters that use the -na-LDR prototypes are the blank 1/2 counters in the middle top of the 9 counters under the ? Tab of each nationality. Leaders use LDR1. He recommends that we should remove -na-LDR and LDRmark prototypes; then remove the "1" from the -na-LDR1 and LDRmark1 prototypes.
 
 **TR4**: Motion should be included in the Unit58v prototype. **Response**: It would need to be included in Unit58vw as well. At present, Motion is included in the layer of prototypes that utilize the Unit58v and Unit58vw prototypes. It would need to be taken out of each of them. Propose no action at this time; a lot of work for little gain. 
 
