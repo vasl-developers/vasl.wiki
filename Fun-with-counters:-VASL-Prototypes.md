@@ -58,6 +58,11 @@ Items from Prototype issues and actions required:
 
 **TR6**: What is Hindrance = true used for? **Response**: LOS. No action required.
 
+**TR7**: What is Turreted = yes used for? **Response**: It tells VASL to put down a turret counter. No action required.
+
+**TR8**: What is Location used for? **Response**: The Marker=Location trait is used to tell VASL to leave the piece alone when moving stacks. No action required.
+ 
+
 **Section 5 The Way Forward**
 
 How best to keep prototype documentation current?
