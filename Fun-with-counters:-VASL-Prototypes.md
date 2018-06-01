@@ -44,7 +44,7 @@ Why does prototype Unit58c not contain CTRL-F?
 
 Why does prototype amCRW have the trait "Trigger Action - +1 brk ML vs IT?" 
 
-Items from Prototype issues and actions required:
+Items from Prototype issues and actions required (while many of these require no action, there does not seem to be record of that decision, so it seemed useful to include each of the issues here):
 
 **TR1**: Remove the Basic Piece trait from all prototypes: -na-LDR, -na-LDR1, ssGES, geGES, jaHRO, brLDRp1, brLDRp, brLDRo, brLDRo1. **Response**: Agree this should be done.
 
