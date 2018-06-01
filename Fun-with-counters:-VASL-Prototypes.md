@@ -78,9 +78,24 @@ Items from Prototype issues and actions required (while many of these require no
 
 **TR16**: what uses Trail? **Response**: Other > Map > Control has four 1/2" colored (red, yellow, blue, green) counters. When moved, they leave a semi-transparent colored circle in the hex just exited. No action required.
  
+**TR17**: Why is Sniper a Location? **Response**: No information available. Recommend we ask this again.
 
+**TR18**: What is Unit58vw used for? **Response**: some prototypes are based on it. ruOTntCAR, brCTtur, brOTtur, brCTnt, brCTntAVRE, brOTnt, brOTntLVT, brOTntCAR, brTRtur, brTR, etc. but not all nationalities have those prototypes, it seems? Not sure why axCTnt (which uses Unit58vw) should be different than amCTnt (which uses Unit58v). Recommend that this be treated as unresolved and be created as an issue.
 
+**TR19**: Is it necessary to allow Wrecks (Unit58w) to Rotate? **Response**: It doesn't seem like they do… Wrecks can only Show Info (ctrl-I), mark Moved (ctrl-M), Burn (ctrl-B), label (ctrl-L), clone (ctrl-K) and delete (ctrl-D). No action required.
 
+**TR20-22**: Do not exist.
+
+**TR23**: Note that when you are a boxed nationality (Hungarians with light blue outer box and green axis minor inner box), you use the outer box nationality prototypes. **Response**: No action required.
+
+**TR24**: Need a way to ref other counters (and have them show in the counter tray) instead of having to duplicate the counter itself. Cuz if you update it in one place you might not catch all the others where its dupes are. **Response**: Requires further action. Recommend that this be created as an issue.
+
+**TR25**: Could we find a way to put prototypes in folders? **Response**: Requires further action. Recommend that this be created as an issue.
+
+**TR26**: Do not exist.
+
+**TR27**: change default labeling of yellow trail (other > map > control) to "yellow" vice "nml". **Response**: Requires further action. Recommend that this be created as an issue.
+ 
 
  
 
