@@ -34,11 +34,11 @@ The following inconsistencies were identified by Doug Rimmer when preparing his 
 
 Why does prototype CRWmark have  the trait "Layer – mofan"?  INFmark and LDRmark have "Layer – FAN".
 
-Why does prototype LDRmark have the trait "Report Action (Ctrl V)" which is SQ/HS? LDRmark1 has "Report Action (Ctrl V, Ctrl E, Ctrl Q)". 
+Why does prototype LDRmark have the trait "Report Action (Ctrl V)" which is SQ/HS? LDRmark1 has "Report Action (Ctrl V, Ctrl E, Ctrl Q)". **Response**: As per TR3 below, it appears that LDRmark is unused and can be deleted so this question is resolved. No action required.
 
 Why does prototype geOTturF exist? It is identical to geOTtur.
 
-Why does prototype Unit58v not report Wreck in chatter when CTRL-F applied? It is missing the Report Action trait required. Prototype Unit58vw does contain this trait.
+Why does prototype Unit58v not report Wreck in chatter when CTRL-F applied? It is missing the Report Action trait required. Prototype Unit58vw does contain this trait. **Response**: This relates to TR18. Recommend that it be merged with TR18 for resolution.
 
 Why does prototype Unit58c not contain CTRL-F?
 
