@@ -96,7 +96,7 @@ Items from Prototype issues and actions required (while many of these require no
 
 **TR27**: change default labeling of yellow trail (other > map > control) to "yellow" vice "nml". **Response**: Requires further action. Recommend that this be created as an issue.
  
-
+The following issues identified in Tom Repetti's document require further action: TR1, TR3, TR13, TR17, TR18, TR24, TR25, TR27.
  
 
 **Section 5 The Way Forward**
