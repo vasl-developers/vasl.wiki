@@ -61,6 +61,10 @@ Items from Prototype issues and actions required:
 **TR7**: What is Turreted = yes used for? **Response**: It tells VASL to put down a turret counter. No action required.
 
 **TR8**: What is Location used for? **Response**: The Marker=Location trait is used to tell VASL to leave the piece alone when moving stacks. No action required.
+
+**TR9**: What uses -na-OTntCAR? **Response**: Carriers, which are always CE. No action required.
+
+**TR10**: Is it necessary to have nationality-specific wrecks -na-WRK? **Response**:Nothing to suggest that it is necessary, however no evident problem exists. Recommend no action required.
  
 
 **Section 5 The Way Forward**
