@@ -1,0 +1,7 @@
+1. *COMMAND AND CONTROL* 
+
+Command and Control provides a simple abstraction to add basic C2 considerations to Company Commander campaign games and scenarios. “Command and control” is shortened to “command” for brevity and abbreviated “C2” herein to prevent confusion with standard ASL abbreviations.
+
+1. 1. *COMMAND UNITS (C2U):* A C2U is a logical grouping of Units that reflect the command and control structure of a 
+
+1. 1. 1. *COMMAND UNIT COUNTERS:* A C2U is represented on the board by a Command Unit Counter (C2U Counter). 
