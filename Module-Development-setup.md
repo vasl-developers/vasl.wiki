@@ -3,7 +3,7 @@ _**This page represents an abridged description of how to install and use the ne
 
 # Required software
 
-Install JDK 1.7. The JRE that comes with VASSAL is not sufficient for compiling the code. Make sure that the JAVA_HOME variable is set in your system environment and is pointing to the correct directory.
+Install JDK 1.7 or higher (1.8 works with VASSAL/VASL but 1.9 does not). The JRE that comes with VASSAL is not sufficient for compiling the code. Make sure that the JAVA_HOME variable is set in your system environment and is pointing to the correct directory.
 
 Install Maven 3.1.0 from  http://maven.apache.org/. Add the path to the mvn command to your PATH environment variable.
 
@@ -45,7 +45,7 @@ You need a special settings.xml in order to be able to build VASL. This file goe
 	</settings>
 ````
 
-For an x64 program files location of the jdk, this worked:
+For an x64 program files location of the jdk, this worked (but use your correct jdk version name):
 ````
 <jdk>C:\Program Files\Java\jdk1.7.0_67</jdk>
 ````
