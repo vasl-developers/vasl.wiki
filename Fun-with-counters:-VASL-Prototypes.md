@@ -32,7 +32,7 @@ The following inconsistencies were identified by Doug Rimmer when preparing his 
 
 **Response:** DBUnit is needed to support Double Blind functionality which is in development mode and thus not applied to all nationalities. Leave all DBUnit prototypes in place. 
 
-Why does prototype CRWmark have  the trait "Layer – mofan"?  INFmark and LDRmark have "Layer – FAN".
+Why does prototype CRWmark have  the trait "Layer – mofan"?  INFmark and LDRmark have "Layer – FAN". **Response:** In all three files the trait is exactly the same but in CRWmark it is not named. Add name FAN to the trait in CRWmark.
 
 Why does prototype LDRmark have the trait "Report Action (Ctrl V)" which is SQ/HS? LDRmark1 has "Report Action (Ctrl V, Ctrl E, Ctrl Q)". **Response**: As per TR3 below, it appears that LDRmark is unused and can be deleted so this question is resolved. No action required.
 
