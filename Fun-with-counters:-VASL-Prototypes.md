@@ -38,7 +38,7 @@ Why does prototype LDRmark have the trait "Report Action (Ctrl V)" which is SQ/H
 
 Why does prototype geOTturF exist? It is identical to geOTtur.
 
-Why does prototype Unit58v not report Wreck in chatter when CTRL-F applied? It is missing the Report Action trait required. Prototype Unit58vw does contain this trait. **Response**: This relates to TR18. Recommend that it be merged with TR18 for resolution.
+Why does prototype Unit58v not report Wreck in chatter when CTRL-F applied? It is missing the Report Action trait required. Prototype Unit58vw does contain this trait. **Response**: This relates to TR18. Unit58v is not actually missing the Report Action trait. CTRL-F (wreck) is part of the Report Action trait at the top of the trait list for Unit58v along with CTRL-X and CTRL-Z. In prototype Unit58vw, the wreck trait is a separate Report Action trait. Making this consistent would be a lot of work for little gain. Recommend no action be taken on this or TR18.
 
 Why does prototype Unit58c not contain CTRL-F?
 
@@ -80,7 +80,7 @@ Items from Prototype issues and actions required (while many of these require no
  
 **TR17**: Why is Sniper a Location? **Response**: No information available. Recommend we ask this again.
 
-**TR18**: What is Unit58vw used for? **Response**: some prototypes are based on it. ruOTntCAR, brCTtur, brOTtur, brCTnt, brCTntAVRE, brOTnt, brOTntLVT, brOTntCAR, brTRtur, brTR, etc. but not all nationalities have those prototypes, it seems? Not sure why axCTnt (which uses Unit58vw) should be different than amCTnt (which uses Unit58v). Recommend that this be treated as unresolved and be created as an issue.
+**TR18**: What is Unit58vw used for? **Response**: some prototypes are based on it. ruOTntCAR, brCTtur, brOTtur, brCTnt, brCTntAVRE, brOTnt, brOTntLVT, brOTntCAR, brTRtur, brTR, etc. but not all nationalities have those prototypes, it seems? Not sure why axCTnt (which uses Unit58vw) should be different than amCTnt (which uses Unit58v). Recommend that this be treated as unresolved and be created as an issue. Update Jan 2002: the only difference between Unit58v and Unit58vw is the placement of the Wreck trait (see above). It would be possible to replace one with the other. 
 
 **TR19**: Is it necessary to allow Wrecks (Unit58w) to Rotate? **Response**: It doesn't seem like they do… Wrecks can only Show Info (ctrl-I), mark Moved (ctrl-M), Burn (ctrl-B), label (ctrl-L), clone (ctrl-K) and delete (ctrl-D). No action required.
 
