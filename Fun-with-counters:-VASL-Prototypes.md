@@ -40,7 +40,7 @@ Why does prototype geOTturF exist? It is identical to geOTtur. **Response**: Onl
 
 Why does prototype Unit58v not report Wreck in chatter when CTRL-F applied? It is missing the Report Action trait required. Prototype Unit58vw does contain this trait. **Response**: This relates to TR18. Unit58v is not actually missing the Report Action trait. CTRL-F (wreck) is part of the Report Action trait at the top of the trait list for Unit58v along with CTRL-X and CTRL-Z. In prototype Unit58vw, the wreck trait is a separate Report Action trait. Making this consistent would be a lot of work for little gain. Recommend no action be taken on this or TR18.
 
-Why does prototype Unit58c not contain CTRL-F?
+Why does prototype Unit58c not contain CTRL-F? **Response**: Unit58c is not actually missing the Report Action trait. CTRL-F (wreck) is part of the Report Action trait at the top of the trait list for Unit58c along with CTRL-X and CTRL-Z. No action required.
 
 Why does prototype amCRW have the trait "Trigger Action - +1 brk ML vs IT?" 
 
