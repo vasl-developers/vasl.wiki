@@ -36,7 +36,7 @@ Why does prototype CRWmark have  the trait "Layer – mofan"?  INFmark and LDRma
 
 Why does prototype LDRmark have the trait "Report Action (Ctrl V)" which is SQ/HS? LDRmark1 has "Report Action (Ctrl V, Ctrl E, Ctrl Q)". **Response**: As per TR3 below, it appears that LDRmark is unused and can be deleted so this question is resolved. No action required.
 
-Why does prototype geOTturF exist? It is identical to geOTtur.
+Why does prototype geOTturF exist? It is identical to geOTtur. **Response**: Only one counter uses this prototype according to the Buildfile, "37 FlaK/Pz IV [fire]". Could not find in Editor. No action required.
 
 Why does prototype Unit58v not report Wreck in chatter when CTRL-F applied? It is missing the Report Action trait required. Prototype Unit58vw does contain this trait. **Response**: This relates to TR18. Unit58v is not actually missing the Report Action trait. CTRL-F (wreck) is part of the Report Action trait at the top of the trait list for Unit58v along with CTRL-X and CTRL-Z. In prototype Unit58vw, the wreck trait is a separate Report Action trait. Making this consistent would be a lot of work for little gain. Recommend no action be taken on this or TR18.
 
