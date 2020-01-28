@@ -42,7 +42,7 @@ Why does prototype Unit58v not report Wreck in chatter when CTRL-F applied? It i
 
 Why does prototype Unit58c not contain CTRL-F? **Response**: Unit58c is not actually missing the Report Action trait. CTRL-F (wreck) is part of the Report Action trait at the top of the trait list for Unit58c along with CTRL-X and CTRL-Z. No action required.
 
-Why does prototype amCRW have the trait "Trigger Action - +1 brk ML vs IT?" 
+Why does prototype amCRW have the trait "Trigger Action - +1 brk ML vs IT?" **Response**: This applies to Allied Minor and should be deleted from the amCRW prototype.
 
 Items from Prototype issues and actions required (while many of these require no action, there does not seem to be record of that decision, so it seemed useful to include each of the issues here):
 
