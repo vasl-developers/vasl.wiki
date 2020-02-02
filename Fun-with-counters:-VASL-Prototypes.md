@@ -54,7 +54,7 @@ Items from Prototype issues and actions required (while many of these require no
 
 **TR4**: Motion should be included in the Unit58v prototype. **Response**: It would need to be included in Unit58vw as well. At present, Motion is included in the layer of prototypes that utilize the Unit58v and Unit58vw prototypes. It would need to be taken out of each of them. Propose no action at this time; a lot of work for little gain. 
 
-**TR5**: Hindrance is a good candidate for splitting Unit58v into Hindrance Types (AFVs) vs Non Hindrance Types (Trucks and...) Response: At present, a Hindrance trait is included in the layer of prototypes that utilize the Unit58v and Unit58vw prototypes. This layer already has separate prototypes for vehicle types which provide a hindrance and those that don't. Propose no action at this time; a lot of work for little gain. 
+**TR5**: Hindrance is a good candidate for splitting Unit58v into Hindrance Types (AFVs) vs Non Hindrance Types (Trucks and...) **Response**: At present, a Hindrance trait is included in the layer of prototypes that utilize the Unit58v and Unit58vw prototypes. This layer already has separate prototypes for vehicle types which provide a hindrance and those that don't. Propose no action at this time; a lot of work for little gain. 
 
 **TR6**: What is Hindrance = true used for? **Response**: LOS. No action required.
 
@@ -78,7 +78,7 @@ Items from Prototype issues and actions required (while many of these require no
 
 **TR16**: what uses Trail? **Response**: Other > Map > Control has four 1/2" colored (red, yellow, blue, green) counters. When moved, they leave a semi-transparent colored circle in the hex just exited. No action required.
  
-**TR17**: Why is Sniper a Location? **Response**: No information available. Recommend we ask this again.
+**TR17**: Why is Sniper a Location? **Response**: See TR8. Sniper counters are not moved as part of a stack.
 
 **TR18**: What is Unit58vw used for? **Response**: some prototypes are based on it. ruOTntCAR, brCTtur, brOTtur, brCTnt, brCTntAVRE, brOTnt, brOTntLVT, brOTntCAR, brTRtur, brTR, etc. but not all nationalities have those prototypes, it seems? Not sure why axCTnt (which uses Unit58vw) should be different than amCTnt (which uses Unit58v). Recommend that this be treated as unresolved and be created as an issue. Update Jan 2002: the only difference between Unit58v and Unit58vw is the placement of the Wreck trait (see above). It would be possible to replace one with the other. 
 
