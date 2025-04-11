@@ -33,9 +33,9 @@ Almost all of the standard ASL Overlays now work with LOS. There are a few speci
 
 ASLMap.adjustLOStoOverlays(), and the subsequent method calls that it makes, move through the overlay graphic image pixel-by-pixel and where a terrain color is found, determine what terrain it represents and then replaces the terrain value and, if necessary, elevation value in terrainGrid and elevationGrid at the x, y point on the board matching the position of the overlay pixel on the board. A number of special cases are handled within these methods, such as dealing with hex centre dots or inherent terrain types such as Orchards. Additionally, various values in los data objects such as Hexes and Locations are updated to reflect new terrain and elevation values. These changes are made to runtime objects held in the VASL.LOS.Map.Map object created by ASLMap.buildVASLMap(). They are not saved back to the LOSData file in bdXX files. For more information on the data stored in LOSData files, see the LOS DATA section.
 
-_Note: The ASL Overlays used by Boardpicker are stored in zip files which are installed to a ‘boards/overlays’ directory. There is a .zip file for each type of ASL Overlay (Brush, Grain, Woods, etc.) and each zip file contains the various sizes (in hexes) of overlay or different configurations (such as the building overlays) along with copies of each to match the possible 6 orientations of the ASL Overlay (one hex overlays usually have only one version in the zip file). The zip files are named ovrXX (i.e. ovrB, ovrHI). These overlay files are now subject to the same automatic synchronization as used for boards. _
+_Note: The ASL Overlays used by Boardpicker are stored in zip files which are installed to a ‘boards/overlays’ directory. There is a .zip file for each type of ASL Overlay (Brush, Grain, Woods, etc.) and each zip file contains the various sizes (in hexes) of overlay or different configurations (such as the building overlays) along with copies of each to match the possible 6 orientations of the ASL Overlay (one hex overlays usually have only one version in the zip file). The zip files are named ovrXX (i.e. ovrB, ovrHI). These overlay files are now subject to the same automatic synchronization as used for boards._
 
-_However, new ASL overlays and overlays produced by TPP are NOT included in auto synchronization and must be downloaded, unzipped and placed in the ‘overlays’ directory by the user. One future development might be to move these overlays to the automatic synchronization model so they would also download automatically when updated or when selected for use and not already present on the user’s device. _
+_However, new ASL overlays and overlays produced by TPP are NOT included in auto synchronization and must be downloaded, unzipped and placed in the ‘overlays’ directory by the user. One future development might be to move these overlays to the automatic synchronization model so they would also download automatically when updated or when selected for use and not already present on the user’s device._
 
 ### (2)	Adding overlays via the Draggable Overlays buttons or Overlays Extension
 Once a map has been opened in VASL, users can click the Overlays button in the toolbar (which will appear if the extension has been installed and loaded when VASL was started); a window appears allowing users to select an ASL Overlay and drag it on to the map. The ASL Overlay is created on the map as a VASL counter.  It can be selected and, using keystrokes or a right-click pop up menu, rotated and certain terrain transformations applied. 
@@ -48,7 +48,7 @@ Many, but not all, of the generic terrain-based overlays do work with the LOS en
 
 Although overlays added via the Draggable Overlays buttons or Overlays Extension are counters, they differ in appearance from Unit and Information counters which “sit on the map”. Overlay counters appear to merge into the map just as overlays added by the Boardpicker do. However, these overlay counters can be selected and manipulated during play, while the Boardpicker overlays cannot. 
 
-_Note: The functioning of the Overlays extension does not limit it to only containing ASL Overlays. It could handle more general image transformations. It does in fact contain several Board Specific Overlays (BSO) at present. _
+_Note: The functioning of the Overlays extension does not limit it to only containing ASL Overlays. It could handle more general image transformations. It does in fact contain several Board Specific Overlays (BSO) at present._
 
 _One future development might be to combine the ‘built-in’ draggable overlays with the Overlays extension in order to reduce the number of possible ways to add overlays which can be confusing to users._ 
 
@@ -61,13 +61,13 @@ The Terrain Transformations window is created in code by the ASLBoardPicker.Terr
 
 Clicking ‘Apply’ in the Terrain Transformations window, triggers ASLBoard.setTerrain() for each board involved. It then creates the transformation rule(s) to be applied and, via SSRFilter.java, obtains the list of all possible transformation rules (from ShardBoardMetaData.xml) which have been added to the board files, which are instances of ASLBoard. These include the different types of rules: color mappings, overlays, and underlays. SSRFilter.loadRules() then matches the transformation rule(s) with these rules and creates an ‘overlay’ object for each overlay required. 
 
-_Note: the ASLBoard.setTerrain() and following methods can be used to apply terrain transforms to overlays that have been added to a board file as well as to board itself. _
+_Note: the ASLBoard.setTerrain() and following methods can be used to apply terrain transforms to overlays that have been added to a board file as well as to board itself._
 
 ASLBoard.setTerrain() then calls ASLBoard.resetImage() to change the appearance of the board or overlay being transformed. The changes are managed by the ASLBoard.BoardOp.eval() method and adds the overlay image to the board image file stored in memory at the required place in the image file by calling Overlay.getImage(). These changes are not saved when the game is saved but are recreated every time a game is opened. 
 
 After the board transformation is completed and the TerrainSSR window is closed, clicking on Finish in the Boardpicker window will trigger ASLMap.buildVASLMap() and in turn VASLBoard.applyColorSSRRulesMap() which will handle the terrain and elevation changes to the LOSData.
  
-__Note: It appears that the ASLMap.adjustLOStoOverlays() method as described under method (1) previously, which adjusts the LOS data for most terrain transformation overlays, excepting Board-Specific Overlays, is also being called for many of these transformations. This should be stopped where a LOSSSRule for the transformation exists. __
+_Note: It appears that the ASLMap.adjustLOStoOverlays() method as described under method (1) previously, which adjusts the LOS data for most terrain transformation overlays, excepting Board-Specific Overlays, is also being called for many of these transformations. This should be stopped where a LOSSSRule for the transformation exists._
 
 ### (4)	TerrainSSR transformations handled by underlays
 The second of the four code-based methods used to add a terrain transformation involves underlays which are a predefined terrain pattern applied as an overlay similar to the previous method. This is invisible to the user who makes a terrain transformation selection without seeing or selecting the specific underlay image.
@@ -76,7 +76,7 @@ To make specific terrain transformations, such as Grain to Woods for example, th
 
 Clicking ‘Apply’ in the Terrain Transformations window, triggers ASLBoard.setTerrain() for each board involved. It then creates the transformation rule(s) to be applied and, via SSRFilter.java, obtains the list of all possible transformation rules (from ShardBoardMetaData.xml) which have been added to the board files, which are instances of ASLBoard. These include the different types of rules: color mappings, overlays, and underlays. SSRFilter.loadRules() then matches the transformation rule(s) with these rules and creates an ‘overlay’ object for each overlay required. 
 
-_Note: the ASLBoard.setTerrain() and following methods can be used to apply terrain transforms to overlays that have been added to a board file as well as to board itself. _
+_Note: the ASLBoard.setTerrain() and following methods can be used to apply terrain transforms to overlays that have been added to a board file as well as to board itself._
 
 ASLBoard.setTerrain() then calls ASLBoard.resetImage() to change the appearance of the board or overlay being transformed. The changes are managed by the ASLBoard.BoardOp.eval() method which calls Underlay.getImage() to add the board image file stored in memory on top terrain pattern image and turn certain pixels in the board image file transparent at the required places. These changes are not saved when the game is saved but are recreated every time a game is opened. 
 
@@ -84,7 +84,7 @@ After the board transformation is completed and the TerrainSSR window is closed,
 
 _Note: It appears that the ASLMap.adjustLOStoOverlays() method as described under method (1) previously, which adjusts the LOS data for most terrain transformation overlays, excepting Board-Specific Overlays, is also being called for many of these transformations. This should be stopped where a LOSSSRule for the transformation exists._
  
-_(5)	Terrain transformations handled by ColorSSR_
+### (5)	Terrain transformations handled by ColorSSR
 The third of the four code-based methods used to add a terrain transformation involves colour mapping, in which all pixels of a colour on a board image are changed to another specified colour. This is invisible to the user who makes a terrain transformation selection without seeing or selecting the specific overlay image.
 
 To make specific terrain transformations, such as all buildings are stone for example, the user selects the TerrainSSR button on the Boardpicker window. This opens the Terrain Transformations window (see method (1) previously for more detail on this window) from which the user selects one or more specific changes and then clicks on ‘Apply’ to make the change which display on the Board image in the Boardpicker window.
@@ -97,7 +97,7 @@ ASLBoard.setTerrain() then calls ASLBoard.resetImage() to change the appearance 
  
 After the board transformation is completed and the TerrainSSR window is closed, clicking on Finish in the Boardpicker window will trigger ASLMap.buildVASLMap() and in turn VASLBoard.applyColorSSRRulesMap() which will handle the terrain and elevation changes to the LOSData.
  
-_Note: It appears that the ASLMap.adjustLOStoOverlays() method as described under method (1) previously, which adjusts the LOS data for most terrain transformation overlays, excepting Board-Specific Overlays, is also being called for many of these transformations. This should be stopped where a LOSSSRule for the transformation exists. _
+_Note: It appears that the ASLMap.adjustLOStoOverlays() method as described under method (1) previously, which adjusts the LOS data for most terrain transformation overlays, excepting Board-Specific Overlays, is also being called for many of these transformations. This should be stopped where a LOSSSRule for the transformation exists._
 
 ### (6)	Terrain transformations that only change LOS data
 The last of the four code-based methods used to add a terrain transformation involves changing the LOS data when no visible change is required to the map image. 
@@ -106,7 +106,7 @@ To make specific terrain transformations, such as Multiple Wood Building hexes t
 
 Clicking ‘Apply’ in the Terrain Transformations window, triggers ASLBoard.setTerrain() for each board involved. Since no visual changes are required, the code completes without making any changes. 
 
-_Note: the ASLBoard.setTerrain() and following methods can be used to apply terrain transforms to overlays that have been added to a board file as well as to board itself. _
+_Note: the ASLBoard.setTerrain() and following methods can be used to apply terrain transforms to overlays that have been added to a board file as well as to board itself._
 
 After the board transformation is completed and the TerrainSSR window is closed, clicking on Finish in the Boardpicker window will trigger ASLMap.buildVASLMap() and in turn VASLBoard.applyColorSSRRules() which will handle the terrain and elevation changes to the LOSData. 
 
