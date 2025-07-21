@@ -1,5 +1,7 @@
 ## Introduction
 
+**NOTE: As of July, 2025 this document is outdated and will be revised shortly to align with major code revisions currently under development.** 
+
 This document describes how certain code variables are used in the code that handles LOS Checking in VASL. I wrote it to understand better (1) what I have done over time to handle different situations; (2) problems that arise from the current situation; (3) missing or incomplete structures that need to be changed. I am posting it so that anyone else trying to understand how the LOS code works can benefit from this information.
 
 ### Map and Cropping Configurations
