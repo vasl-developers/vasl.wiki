@@ -1,6 +1,6 @@
 # LOS-GUI INSTALLATION INSTRUCTIONS	
 
-## Updated:	March, 2024
+**Updated:	March, 2024**
 
 
 
