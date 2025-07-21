@@ -1,20 +1,18 @@
-This is a first effort to create a page that usefully describes VASL prototypes used in VASL counters. 
+This page describes VASL prototypes used in VASL counters. 
 
-Initially, I have thrown out a bare bones structure for the page and linked a number of relevant documents. Feel free to edit the structure and add thoughts, ideas, documents that you have.
+_As of July, 2025, it is still missing sections and is somewhat outdated._
 
-Doug
+## Section 1 The Purpose and Use of Prototypes in counter making
 
-**Section 1 The Purpose and Use of Prototypes in counter making**
-
-**Section 2 Current VASL Prototypes**
+## Section 2 Current VASL Prototypes
 
 Detailed description of existing prototypes
 
-**Section 3 Hierarchy of Prototypes**
+## Section 3 Hierarchy of Prototypes
 
 Description of how various prototypes are linked together to form counters
 
-**Section 4 Problems and Issues**
+## Section 4 Problems and Issues
 
 **Edited by Doug Rimmer, starting May 30, 2018 to propose resolution of these items and those listed in Tom Repetti's "Prototype issues and actions required" document from Section 6.**
 
@@ -99,7 +97,7 @@ Items from Prototype issues and actions required (while many of these require no
 The following issues identified in Tom Repetti's document require further action: TR1, TR3, TR13, TR17, TR18, TR24, TR25, TR27.
  
 
-**Section 5 The Way Forward**
+## Section 5 The Way Forward
 
 How best to keep prototype documentation current?
 
@@ -109,7 +107,7 @@ What opportunities exist to improve the existing prototype structure?
 
 Who is using the prototypes and can we make them easier/simpler to use?
 
-**Section 6 Reference material**
+## Section 6 Reference material
 
 This section should disappear as the information in the documents below gets integrated into the above sections.
 
