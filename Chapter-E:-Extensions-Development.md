@@ -36,7 +36,7 @@ In about 2 years, (4 VASL versions from now) we can start to cull the older exte
 
 ## What About Compatibility?
 
-More details on compatibility are available here. 
+More details on compatibility are available at https://github.com/vasl-developers/vasl/wiki/Chapter-P:-Version-compatibility-in-VASL. 
 
 In short, for existing extensions saved with GIF/PNG files, counter images will appear when the game is opened in 6.7.0 and beyond. When using new, SVG-based extensions, counters will not appear when opening the game in 6.6.10 and earlier versions. 
 
