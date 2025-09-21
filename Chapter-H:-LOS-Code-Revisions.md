@@ -14,7 +14,7 @@ When a LOS Check is made during play, various code classes implement the LOS rul
 The initial revamp of the LOS Code includes changes to deal with the first aspect, setting up the LOS Engine environment, and does not change the implementation of LOS rules (one or two bug fixes aside). 
 Additional stages of the revamp will (1) revise the code used to apply LOS rules and (2) move all of the LOS code into one area of the VASL code base. At present bits and pieces of the code used are found in a number of classes which often makes debugging harder. 
 
-## Revamp of the LOS Engine environment
+## Revamp of the LOS Engine environment (as in VASL6.7.1-beta6 released Sept 21, 2025)
 
 The flow of revised code is as follows:
 1.	A new game is (a) created via Boardpicker or (b) opened from a saved game file (.vsav).
