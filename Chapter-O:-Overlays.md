@@ -6,7 +6,7 @@ This document describes the various ways in which overlays can be applied to a V
 
 Each of these methods provides different functionality and results for the user and is described in detail below.
 
-1.	USING BOARDPICKER 
+# 1.	USING BOARDPICKER 
 The BoardPicker window is accessed when adding a new board to an ASL Map, either from the Start a New Game option on the VASL File menu or when using the Pick New Boards for this Scenario option from the ASL drop down menu:
     
 From the BoardPicker window, click on the Add Overlays button:
