@@ -44,5 +44,38 @@ Adding LOSData to a board begins with an already existing board file and involve
 
 At this stage the process is complete. All of the source files are stored in the VASL code repository boards/src directory. The compiled VASL board file is in the VASL board repository /bdFiles directory. VASL 6.4.3 and higher will use this repository to automatically check for updates of the board and download them when VASL users select the board for use in a scenario.
 
+## ADDING NEW AND UPDATED BOARDS, OVERLAYS AND EXTENSIONS TO THE GITHUB REPOSITORIES
+
+### (1)	 Boards
+When pushing new boards/board versions to the VASL repo it is necessary to push an updated version of the associated .xml file as well.
+
+The new/updated board files (bdXX) should be placed in the VASL/boards/bdFiles folder.
+
+If the board supports los checking then, for new boards, create a folder with the board name (bdXX) in the VASL/boards/src folder and then place a copy of all of the individual files from the bdXX zip file into this new folder. For updated boards, place the new version of the revised files into the existing VASL/boards/src/bdXX folder.
+
+Update the v5boardVersions.xml file in the VASL/boards folder.
+
+### (2)	Overlays
+For new overlays or new versions thereof it is necessary to update both the VASL repo and the VASL.info repo on GitHub.
+
+For the VASL repo on github, push an updated version of the v5overlayVersions.xml file as well. Push the .xml file to VASL/boards, push the overlay file (ovrXX) to VASL/boards/bdFiles/overlays and push any new/revised images in the overlay file to VASL/boards/bdFiles/overlays/images.
+
+For the VASL.info repo, depending on the overlay, either add the revised overlay (ovrXX) to the Standard_overlays.zip file or push it up as a new overlay to the vasl-website/boards/overlays folder on github. Update the html in vasl-website/overlays.htm as required.
+
+### (3) Extensions
+For new extensions or new versions thereof it is necessary to update both the VASL repo and the VASL.info repo on GitHub.
+
+For the VASL repo on github, it is necessary to push an updated version of the extensionVersions.xml file to VASL/dist.
+
+For the VASL.info repo, push the new or revised extension (XXX.vmdx) to the vasl-website/extensions/e6 folder on github. Update the html in vasl-website/extensions.htm as required.
+
+In all cases, when updating the .xml files for new/updated boards, overlays or extensions please update both the version number and the date of the new version.
+
+Board and overlay files are checked for new/updated versions when selected via Boardpicker AND when used in a saved game file (.vsav/.vlog) that is opened on the device running VASL.
+
+At present, extension versions are not checked at start up (when extensions are loaded) but are only checked when a loaded game file is updated from a previous VASL version to the new VASL version using the newly-reactivated Game Update function.
+
+
+
 ## CREATING A PLAYTEST BOARD
 Sometimes it is useful to create a simple board with minimal effort to support playtesting. In these cases, all that is required is (1) the board image file and (2) the data file as described above. Zip those two together as described above and the board will work (without VASL los checking of course).
